@@ -3,15 +3,19 @@ It is developed at the [Leibniz Institute for the German Language (IDS)](https:/
 [German Reference Corpus DeReKo](https://www.ids-mannheim.de/digspra/kl/projekte/korpora/) at
 **[korap.ids-mannheim.de](https://korap.ids-mannheim.de/)**.
 
-## Try it locally
+## Run your own KorAP
 
-With [Docker](https://www.docker.com/) (or rootless [Podman](https://podman.io/)) installed, this command starts KorAP with an example corpus:
+With [Docker](https://www.docker.com/) (or rootless [Podman](https://podman.io/)) installed, one command starts KorAP with an example corpus on your computer – on Linux, macOS and Windows:
 
 ```bash
 curl -s https://raw.githubusercontent.com/KorAP/KorAP-Docker/master/compose.yaml | docker compose -p korap -f - --profile open --profile example up
 ```
 
-On Windows, start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) and run the same command in PowerShell, with `curl.exe` instead of `curl`.
+On Windows, start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) and run this in PowerShell:
+
+```powershell
+curl.exe -s https://raw.githubusercontent.com/KorAP/KorAP-Docker/master/compose.yaml | docker compose -p korap -f - --profile open --profile example up
+```
 
 Then open [http://localhost:3543/?q=geht](http://localhost:3543/?q=geht) to see the hits for `geht`.
 
