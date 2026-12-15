@@ -8,11 +8,12 @@ It is developed at the [Leibniz Institute for the German Language (IDS)](https:/
 With [Docker](https://www.docker.com/) (or rootless [Podman](https://podman.io/)) installed, this command starts KorAP with an example corpus:
 
 ```bash
-curl -s https://raw.githubusercontent.com/KorAP/KorAP-Docker/master/compose.yaml | \
-  COMPOSE_PROFILES=open,example INDEX=example-index docker compose -p korap -f - up
+curl -s https://raw.githubusercontent.com/KorAP/KorAP-Docker/master/compose.yaml | docker compose -p korap -f - --profile open --profile example up
 ```
 
-Then open [http://localhost:64543](http://localhost:64543) and search for `geht`.
+On Windows, start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) and run the same command in PowerShell, with `curl.exe` instead of `curl`.
+
+Then open [http://localhost:3543](http://localhost:3543) and search for `geht`.
 
 ## Use your own corpus
 
