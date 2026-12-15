@@ -13,7 +13,7 @@ curl -s https://raw.githubusercontent.com/KorAP/KorAP-Docker/master/compose.yaml
 
 On Windows, start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) and run the same command in PowerShell, with `curl.exe` instead of `curl`.
 
-Then open [http://localhost:3543](http://localhost:3543) and search for `geht`.
+Then open [http://localhost:3543/?q=geht](http://localhost:3543/?q=geht) to see the hits for `geht`.
 
 ## Use your own corpus
 
